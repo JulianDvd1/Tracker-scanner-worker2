@@ -34,7 +34,7 @@ jobs:
             os: windows-latest
             token_index: 2
           - shard: 6
-            os: os: ubuntu-22.04
+            os: ubuntu-22.04
             token_index: 3
           - shard: 7
             os: macos-15
